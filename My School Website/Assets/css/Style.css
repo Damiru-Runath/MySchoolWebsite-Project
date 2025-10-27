@@ -61,7 +61,7 @@ h1{
 .Highlights{
     display: flex;
     text-align: center;
-    margin-left: 250px;
+    
     
 }
 .Date{
@@ -140,3 +140,4 @@ section{
     .contact-form button:hover {
       background-color: #75103d;
     }
+
